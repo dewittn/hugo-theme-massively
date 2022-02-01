@@ -6,6 +6,12 @@ googleanalytics = ""
 disqusShortname = ""
 #disableKinds = ["taxonomy", "taxonomyTerm"]
 
+## Enables <sup> and <sub>
+[markup]
+[markup.goldmark]
+  [markup.goldmark.renderer]
+    unsafe = true
+
 # For Pages the .RelPermalink must match the menu .URL 
 # For sections the name/directory must match the menu .Identifier
 [menu]
