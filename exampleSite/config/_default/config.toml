@@ -6,7 +6,7 @@ googleanalytics = ""
 disqusShortname = ""
 #disableKinds = ["taxonomy", "taxonomyTerm"]
 
-## Enables <sup> and <sub>
+## Config for extra markdown features
 [markup]
 [markup.goldmark]
   [markup.goldmark.extensions]
