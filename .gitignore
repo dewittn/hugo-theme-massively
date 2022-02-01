@@ -1,5 +1,6 @@
 node_modules
 exampleSite/public
+exampleSite/resources
 .publish
 .nova
 .DS_Store
