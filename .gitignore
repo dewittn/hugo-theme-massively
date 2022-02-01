@@ -5,3 +5,4 @@ exampleSite/resources
 .nova
 .DS_Store
 .hugo_build.lock
+*.content
