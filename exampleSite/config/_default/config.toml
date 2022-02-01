@@ -9,8 +9,24 @@ disqusShortname = ""
 ## Enables <sup> and <sub>
 [markup]
 [markup.goldmark]
+  [markup.goldmark.extensions]
+    definitionList = true
+    footnote = true
+    linkify = true
+    strikethrough = true
+    table = true
+    taskList = true
+    typographer = true
+  [markup.goldmark.parser]
+    autoHeadingID = true
+    autoHeadingIDType = 'github'
+    [markup.goldmark.parser.attribute]
+      block = true
+      title = true
+      table = true
   [markup.goldmark.renderer]
     unsafe = true
+
 
 # For Pages the .RelPermalink must match the menu .URL 
 # For sections the name/directory must match the menu .Identifier
