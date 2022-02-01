@@ -1,13 +1,10 @@
 <!-- CSS -->
+{{ $style := resources.Get "css/main.css" }}
 {{ if .Site.IsServer }}
-  {{ $style := resources.Get "css/main.css" }}
-  
   {{/* SASS Disabled. Hugo 0.91 won't work with newer CSS/SASS functions */}}
   {{/* $style := resources.Get "scss/main.scss" | resources.ExecuteAsTemplate "main.scss" . | toCSS (dict "targetPath" "assets/css/main.css" "enableSourceMap" true) */}}
   <link rel="stylesheet" href="{{ ($style).RelPermalink }}">
 {{ else }}
-  {{ $style := resources.Get "css/main.css" | resources.Minify }}
-  
   {{/* SASS Disabled. Hugo 0.91 won't work with newer CSS/SASS functions */}}
   {{/* $style := resources.Get "scss/main.scss" | resources.ExecuteAsTemplate "main.scss" . | toCSS (dict "targetPath" "assets/css/main.css" "enableSourceMap" false) */}}
   <link rel="stylesheet" href="{{ ($style | minify).RelPermalink }}">
