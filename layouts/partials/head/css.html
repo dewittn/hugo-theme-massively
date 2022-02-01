@@ -1,13 +1,21 @@
 <!-- CSS -->
 {{ if .Site.IsServer }}
-{{ $style := resources.Get "scss/main.scss" | resources.ExecuteAsTemplate "main.scss" . | toCSS (dict "targetPath" "assets/css/main.css" "enableSourceMap" true) }}
-<link rel="stylesheet" href="{{ ($style).RelPermalink }}">
+  {{ $style := resources.Get "css/main.css" }}
+  
+  {{/* SASS Disabled. Hugo 0.91 won't work with newer CSS/SASS functions */}}
+  {{/* $style := resources.Get "scss/main.scss" | resources.ExecuteAsTemplate "main.scss" . | toCSS (dict "targetPath" "assets/css/main.css" "enableSourceMap" true) */}}
+  <link rel="stylesheet" href="{{ ($style).RelPermalink }}">
 {{ else }}
-{{ $style := resources.Get "scss/main.scss" | resources.ExecuteAsTemplate "main.scss" . | toCSS (dict "targetPath" "assets/css/main.css" "enableSourceMap" false) }}
-<link rel="stylesheet" href="{{ ($style | minify).RelPermalink }}">
+  {{ $style := resources.Get "css/main.css" | resources.Minify }}
+  
+  {{/* SASS Disabled. Hugo 0.91 won't work with newer CSS/SASS functions */}}
+  {{/* $style := resources.Get "scss/main.scss" | resources.ExecuteAsTemplate "main.scss" . | toCSS (dict "targetPath" "assets/css/main.css" "enableSourceMap" false) */}}
+  <link rel="stylesheet" href="{{ ($style | minify).RelPermalink }}">
 {{ end }}
+
 {{ with .Site.Params.favicon }}
-<link rel="shortcut icon" href="{{ . }}">
+  <link rel="shortcut icon" href="{{ . }}">
 {{ end }}
+
 {{ $noscript := resources.Get "scss/noscript.scss" | resources.ExecuteAsTemplate "noscript.scss" . | toCSS (dict "targetPath" "assets/css/noscript.css" "enableSourceMap" false) }}
 <noscript><link rel="stylesheet" href='{{ $noscript.RelPermalink }}' /></noscript>
