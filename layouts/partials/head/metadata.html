@@ -1,3 +1,6 @@
 <title>{{ if eq (.Site.Title) (.Title) }}{{ .Site.Title }}{{ else }}{{ .Title }} &middot; {{ .Site.Title }}{{ end }}</title>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+{{ with .Site.Params.themeColor }}
+  <meta name="theme-color" content="{{ . }}" />
+{{ end }}
