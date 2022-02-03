@@ -42,13 +42,23 @@ disqusShortname = ""
     url = "/elements/"
     weight = 50
 
-#[params]
+[params]
   ## Set below parameter to define a favicon
   # favicon = "favicon.ico"
+  
   ## Set to change date format
   # dateFormat = "2.1.2006"
+  
   ## Set theme-color for mobile devices
-  # themeColor = "#ffffff"
+  ## Basic schema settings are light/dark
+  ## Using customMedia will override light/dark settings
+  [[params.themeColor]]
+    schema = "light"
+    content = "#ffffff"
+    #customMedia = ""
+  [[params.themeColor]]
+    schema = "dark"
+    content = "#000000"
 
 # Below parameters can be set to override default post settings
 [params.posts]
