@@ -12,9 +12,9 @@
 		{{ template "_internal/opengraph.html" . }}
 	</head>
 	<body lang='{{ .Site.Language.Lang | default "en-us" }}' class="is-preload">		
-		{{ $postPerPage := .Site.Params.Posts.pagesize | default 6 }}
-		{{ $featuredPostEnabled := .Site.Params.Posts.featuredpost | default true }}
-		{{ $folderName :=  .Site.Params.folderName | default "posts" }}
+		{{ $postPerPage := .Site.Params.Posts.pageSize | default 6 }}
+		{{ $featuredPostEnabled := .Site.Params.Posts.featuredPost | default true }}
+		{{ $folderName :=  .Site.Params.Posts.folderName | default "posts" }}
 		{{ $allPosts := where .Site.RegularPages "Section" $folderName }}
 		{{ $remainingPosts := slice }}
 		{{ $featuredPost := slice }}
@@ -29,11 +29,10 @@
 		{{ $isFirstPage := eq $remainingPosts.PageNumber 1 }}
 		<!-- Wrapper -->
 		<div id="wrapper" class="fade-in">
-			
 			{{ if $isFirstPage }}
 				{{ partial "header/intro" . }}
-				
 			{{ end }}
+			
 			{{ partial "header/site-header" . }}
 			{{ partial "header/site-nav" . }}
 		
