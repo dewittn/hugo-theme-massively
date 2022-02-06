@@ -1,10 +1,20 @@
-+++
-Title = "Elements Reference"
-+++
+---
+Title: "Elements Reference"
+gallery:
+    - /images/pic05.jpg
+    - /images/pic06.jpg
+    - /images/pic07.jpg
+    - /images/pic02.jpg
+    - /images/pic03.jpg
+    - /images/pic04.jpg
+    - /images/pic05.jpg
+    - /images/pic06.jpg
+    - /images/pic07.jpg
+---
 
 ## TEXT
 
-This is **bold** and this is strong. This is _italic_ and this is <em>emphasized</em>. This is <sup>superscript</sup> text and this is <sub>subscript</sub> text. This is underlined and this is code: `for (;;) { ... }`. Finally, this is a [link]().
+This is **bold** and this is strong. This is _italic_ and this is <em>emphasized</em>. This is <sup>superscript</sup> text and this is <sub>subscript</sub> text. This is <u>underlined</u> and this is code: `for (;;) { ... }`. Finally, this is a [link](#).
 
 ---
 
@@ -69,18 +79,17 @@ Nunc lacinia ante nunc ac lobortis. Interdum adipiscing gravida odio porttitor s
 ### DEFINITION
 
 {{< definition-group >}}
-{{< definition title="Item 1" >}}
-Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.
-{{< /definition >}}
-
+    {{< definition title="Item 1" >}}
+    Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.
+    {{< /definition >}}
+    
     {{< definition title="Item 2" >}}
     Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.
     {{< /definition >}}
-
+    
     {{< definition title="Item 3" >}}
     Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit adipiscing eu felis iaculis volutpat ac adipiscing accumsan eu faucibus. Integer ac pellentesque praesent.
     {{< /definition >}}
-
 {{< /definition-group >}}
 
 ### ACTIONS
@@ -189,9 +198,11 @@ Lorem ipsum dolor vestibulum ante ipsum primis in faucibus vestibulum. Blandit a
 
 ## IMAGE
 
-FIT
+### FIT
 
 {{< image src="/images/pic01.jpg" class= "fit" >}}
+
+{{< gallery name="gallery" >}}
 
 ### LEFT & RIGHT
 
