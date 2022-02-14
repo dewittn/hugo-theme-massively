@@ -1,4 +1,6 @@
-<title>{{ if eq (.Site.Title) (.Title) }}{{ .Site.Title }}{{ else }}{{ .Title }} &middot; {{ .Site.Title }}{{ end }}</title>
+<title>{{ if .Title }}{{ .Title }} &middot; {{ .Site.Params.Title }}{{else}}{{ .Site.Params.Title }}{{ end }}</title>
+<meta name="description" content="{{ if .Description }}{{ .Description }}{{else}}{{ .Site.Params.Description}}{{end}}" />
+<meta name="keywords" content="{{ if .Keywords }}{{ .Keywords }}{{else}}{{ .Site.Params.Keywords}}{{end}}">
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 {{ range .Site.Params.themeColor }}

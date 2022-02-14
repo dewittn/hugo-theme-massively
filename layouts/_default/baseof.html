@@ -10,6 +10,7 @@
 		{{ partial "head/css" . }}
 		{{ partial "head/rss" . }}
 		{{ template "_internal/opengraph.html" . }}
+		{{ template "_internal/twitter_cards.html" . }}
 	</head>
 	<body lang='{{ .Site.Language.Lang | default "en-us" }}' class="is-preload">		
 		<!-- Wrapper -->
