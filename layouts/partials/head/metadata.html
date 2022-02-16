@@ -1,4 +1,4 @@
-<title>{{ if .Title }}{{ .Title }} &middot; {{ .Site.Params.Title }}{{else}}{{ .Site.Params.Title }}{{ end }}</title>
+<title>{{ with .Title }}{{ . }} &middot; {{ end }}{{ .Site.Params.Title }}</title>
 <meta name="description" content="{{ if .Description }}{{ .Description }}{{else}}{{ .Site.Params.Description}}{{end}}" />
 <meta name="keywords" content="{{ if .Keywords }}{{ .Keywords }}{{else}}{{ .Site.Params.Keywords}}{{end}}">
 <meta charset="utf-8" />
