@@ -3,6 +3,7 @@
 <meta name="keywords" content="{{ if .Keywords }}{{ .Keywords }}{{else}}{{ .Site.Params.Keywords}}{{end}}">
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+
 {{ range .Site.Params.themeColor }}
   <meta 
     name="theme-color" 
@@ -13,4 +14,8 @@
       {{ with .schema }} media="(prefers-color-scheme: {{ . }})" {{ end }} 
     {{ end }}
   />
+{{ end }}
+
+{{ if .Params.disallow }}
+<meta name="robots" content="noindex">
 {{ end }}
