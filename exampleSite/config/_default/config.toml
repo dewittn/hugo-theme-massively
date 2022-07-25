@@ -3,4 +3,5 @@ baseURL = "http://localhost:1313/"
 theme = "hugo-theme-massively"
 googleanalytics = ""
 disqusShortname = ""
+enableRobotsTXT= true
 #disableKinds = ["taxonomy", "taxonomyTerm"]
