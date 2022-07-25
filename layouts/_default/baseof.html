@@ -9,6 +9,7 @@
 		{{ partial "head/metadata" . }}
 		{{ partial "head/css" . }}
 		{{ partial "head/rss" . }}
+		{{ partial "head/scripts" . }}
 		{{ template "_internal/opengraph.html" . }}
 		{{ template "_internal/twitter_cards.html" . }}
 	</head>
@@ -28,6 +29,5 @@
 		</div>
 	
 		{{ template "_internal/google_analytics.html" . }}
-		{{ partial "footer/scripts" . }}
 	</body>
 </html>
